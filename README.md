@@ -38,14 +38,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 November 2026 - To: 29 November 2026
+From: 23 November 2026 - To: 30 November 2026
 
-Total Time: 19 hrs 13 mins
+Total Time: 23 hrs 21 mins
 
-TypeScript   4 hrs 41 mins         >>>>>--------------------   21.40 %
-PHP          3 hrs 57 mins         >>>>>--------------------   18.03 %
-JavaScript   3 hrs 28 mins         >>>>---------------------   15.87 %
-Other        2 hrs 40 mins         >>>----------------------   12.24 %
+TypeScript   5 hrs 48 mins         >>>>>>-------------------   22.66 %
+PHP          4 hrs 39 mins         >>>>>--------------------   18.13 %
+JavaScript   3 hrs 45 mins         >>>>---------------------   14.66 %
+Vue          2 hrs 32 mins         >>-----------------------   09.91 %
+Other        2 hrs 18 mins         >>-----------------------   08.99 %
 ```
 
 <!--END_SECTION:waka-->
