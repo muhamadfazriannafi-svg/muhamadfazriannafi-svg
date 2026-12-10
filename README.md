@@ -38,13 +38,12 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 December 2026 - To: 08 December 2026
+From: 02 December 2026 - To: 09 December 2026
 
-Total Time: 16 hrs 49 mins
+Total Time: 14 hrs 35 mins
 
-TypeScript   6 hrs 35 mins         >>>>>>>>>----------------   34.52 %
-Vue          2 hrs 18 mins         >>>----------------------   12.09 %
-Other        2 hrs 17 mins         >>>----------------------   12.00 %
+TypeScript   6 hrs 13 mins         >>>>>>>>>>---------------   38.04 %
+Other        1 hr 45 mins          >>>----------------------   10.72 %
 ```
 
 <!--END_SECTION:waka-->
